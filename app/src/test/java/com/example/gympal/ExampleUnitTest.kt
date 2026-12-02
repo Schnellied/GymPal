@@ -1,4 +1,4 @@
-package com.example.irldeck
+package com.example.gympal
 
 import org.junit.Test
 

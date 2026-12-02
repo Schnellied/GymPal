@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "IRLdeck"
+rootProject.name = "GymPal"
 include(":app")
